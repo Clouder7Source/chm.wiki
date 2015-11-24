@@ -11,6 +11,11 @@ We use this software in CHM solution stack:
 + jpegoptim
 + optipng
 
+### Java
+
++ Apache Tomcat
++ Jboss
+
 ### MySql
 + mysql
 + mysql-server
