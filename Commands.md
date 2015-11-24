@@ -51,12 +51,3 @@ Create folder structure and virtual host of site
 | -u | --url        | Url of site to create                  | default: ''  |
 | -s | --account    | Username of account to attach the site | default: ''  |
 | -a | --application | Install the application on site. Ex. -a | default: ''  |
-
-###secciton-action
-
-`chm secciton-action [options]`
-
-Description of command
-
-|    | Option       | Description                            |              |
-|----|--------------|----------------------------------------|--------------|
