@@ -8,5 +8,5 @@ We respect the following principles:
 * Integrity, we use only official repos + epel. No change the file structure.
 * Standart, We follow the best practices for performance and security
 
-CHM is initially developed by [Clouder7](www.clouder7.com) summarizing his experience
+CHM is initially developed by [Clouder7](http://www.clouder7.com) summarizing his experience
 
