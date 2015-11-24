@@ -19,6 +19,8 @@ Initial install of solution stack. This assume that run in a CentOS minimal inst
 | -h | --phpmyadmin | Install Phpmyadmin | default: yes |
 | -g | --postgresql | Install PostgreSQL | default: yes |
 | -v | --varnish    | Install Varnish    | default: no  |
+| -j | --varnish    | Install Jboss      | default: no  |
+| -t | --varnish    | Install Tomcat     | default: no  |
 
 ##Account
 
