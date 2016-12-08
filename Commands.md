@@ -2,7 +2,7 @@ List of commands to usage CHM
 
 ##Server
 
-This command configure install and configure the server
+This command install and configure the server
 
 ###server-init
 
@@ -17,7 +17,7 @@ Initial install of solution stack. This assume that run in a CentOS minimal inst
 | -i | --iptables   | Install Iptables   | defautl: yes |
 | -b | --fail2ban   | Install Fail2Ban   | default: yes |
 | -h | --phpmyadmin | Install Phpmyadmin | default: yes |
-| -g | --postgresql | Install PostgreSQL | default: yes |
+| -g | --postgresql | Install PostgreSQL | default: no  |
 | -v | --varnish    | Install Varnish    | default: no  |
 | -j | --varnish    | Install Jboss      | default: no  |
 | -t | --varnish    | Install Tomcat     | default: no  |
